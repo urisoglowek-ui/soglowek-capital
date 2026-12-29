@@ -1,0 +1,9 @@
+# Soglowek Capital — GitHub Pages (Jekyll) settings
+title: Soglowek Capital
+description: "Soglowek Capital invests in real estate. We do deals with our own money. We are building a $500 million portfolio. We are not an investment company. We sometimes work with investors we choose: excellent people who understand the value we bring. Our purpose is to help as many people as possible start their real estate adventures."
+url: https://soglowekcapital.com
+lang: he
+logo: /logo.png
+timezone: Asia/Jerusalem
+
+# The public sitemap is the static sitemap.xml, which lists only the home page.
